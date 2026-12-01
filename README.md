@@ -11,7 +11,7 @@ Import this repo in Vercel and deploy. Leave the framework preset as **Other** a
 
 ## Before launch
 
-Replace the bracketed placeholders in `public/index.html`: business name, testimonial and client details, and contact email, phone and location. Update the `mailto:` address in the footer too.
+Replace the bracketed placeholders in `public/index.html`: testimonial and client details, and contact email, phone and location. Update the `mailto:` address in the footer too.
 
 ## Deployments are manual
 
