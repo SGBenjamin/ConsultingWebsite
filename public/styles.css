@@ -1,0 +1,86 @@
+:root {
+  --navy: #1F2D44;
+  --grey-text: #5C554C;
+  --grey-band: #F6F3EE;
+  --grey-quote: #E9E4DB;
+  --grey-line: #E4DFD6;
+  --accent: #8A4F26;
+  --accent-hover: #7B4420;
+  --serif: 'Source Serif 4', Georgia, serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--navy);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--navy); }
+a:hover { color: var(--grey-text); }
+a:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+
+h1, h2, h3, p, figure, blockquote, address { margin: 0; }
+
+.section { display: flex; justify-content: center; padding: 0 32px; }
+.container { width: 100%; max-width: 1120px; }
+
+/* Header */
+.header { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 32px 0; }
+.brand { font-family: var(--serif); font-size: 21px; font-weight: 600; letter-spacing: .01em; }
+.nav-link { font-size: 15px; font-weight: 500; text-decoration: none; padding: 12px 0; }
+
+/* Hero */
+.hero { min-height: 560px; display: flex; flex-direction: column; justify-content: center; gap: 28px; padding: 72px 0 104px; }
+.hero h1 { max-width: 760px; font-family: var(--serif); font-weight: 500; font-size: 64px; line-height: 1.08; letter-spacing: -.01em; }
+.lead { max-width: 560px; font-size: 19px; line-height: 1.6; color: var(--grey-text); }
+.hero-cta { display: flex; margin-top: 12px; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; text-decoration: none; border-radius: 2px; transition: background .15s; }
+.btn:hover { background: var(--accent-hover); color: #fff; }
+
+/* Services */
+.services { background: var(--grey-band); }
+.services-inner { padding: 112px 0; display: flex; flex-direction: column; gap: 64px; }
+.services-head { display: flex; flex-direction: column; gap: 16px; max-width: 620px; }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--grey-text); }
+.services-head h2 { font-family: var(--serif); font-weight: 500; font-size: 40px; line-height: 1.15; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.card { background: #fff; border: 1px solid var(--grey-line); padding: 40px 36px; display: flex; flex-direction: column; gap: 16px; }
+.card h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; }
+.card p { font-size: 16px; line-height: 1.65; color: var(--grey-text); }
+
+/* Testimonial */
+.testimonial { background: var(--grey-quote); }
+.quote { width: 100%; max-width: 800px; padding: 96px 0; display: flex; flex-direction: column; gap: 32px; align-items: center; text-align: center; }
+.quote blockquote { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.45; }
+.quote figcaption { font-size: 15px; line-height: 1.5; color: var(--grey-text); }
+.quote figcaption strong { font-weight: 600; color: var(--navy); }
+
+/* Footer */
+.footer { background: var(--navy); color: var(--grey-quote); }
+.footer-inner { padding: 88px 0 64px; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; }
+.footer-intro { display: flex; flex-direction: column; gap: 16px; max-width: 420px; }
+.footer-title { font-family: var(--serif); font-size: 28px; font-weight: 500; color: #fff; }
+.footer-intro p { font-size: 16px; line-height: 1.65; color: #C9C3B8; }
+.footer-details { display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.5; font-style: normal; }
+.footer-details a { color: #fff; text-decoration: none; padding: 6px 0; }
+.footer-details a:hover { text-decoration: underline; color: #fff; }
+.footer-details a:focus-visible { outline-color: #fff; }
+.footer-details span { color: #C9C3B8; padding: 6px 0; }
+.footer-legal { width: 100%; border-top: 1px solid #3A4963; padding-top: 24px; font-size: 13px; color: #B8B2A8; }
+
+/* Responsive */
+@media (max-width: 860px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .footer-inner { flex-direction: column; }
+  .hero { min-height: 0; padding: 48px 0 72px; }
+  .hero h1 { font-size: 44px; }
+  .services-inner { padding: 72px 0; }
+  .services-head h2 { font-size: 32px; }
+  .quote { padding: 64px 0; }
+  .quote blockquote { font-size: 24px; }
+}
